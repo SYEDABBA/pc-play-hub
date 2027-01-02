@@ -8,6 +8,8 @@
 - **itch.io:** https://syed-abbas.itch.io/pc-play-hub (free download)
 - Also on AppsDone: https://appsdone.store/app/hu2ycs6gk
 - Indie Hackers: https://www.indiehackers.com/product/pc-play-hub
+- DevHunt: https://devhunt.org/tool/pc-play-hub
+- TinyLaunch (launch 1 Feb 2027): https://www.tinylaunch.com/launch/47418-pc-play-hub
 - **Instagram:** @pcplayhub_official
 - Package: `com.pcplayhb` · Version 3.4 universal · ~49 MB · Android 6.0+ · arm64 / 32-bit / x86 / x86_64
 

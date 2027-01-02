@@ -5,7 +5,8 @@
 ## Download PC Play Hub v3.1 (Free APK)
 - **Google Drive:** https://drive.google.com/file/d/1WLugutj9Hx94ff1RiuGbRYkLJKn0hxGN/view?usp=drivesdk
 - **GitHub:** https://github.com/SYEDABBA/pc-play-hub
-- **Instagram:** @pcplayhub_official
+-  **itch.io:** https://syed-abbas.itch.io/pc-play-hub (free download, v3.1 APK)
+-  **Instagram:** @pcplayhub_official
 - Package: `com.pcplayhb` · Version 3.1 universal · ~48 MB · Android 6.0+ · arm64 / 32-bit / x86 / x86_64
 
 ## Features

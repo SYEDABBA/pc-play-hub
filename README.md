@@ -7,6 +7,7 @@
 - **GitHub:** https://github.com/SYEDABBA/pc-play-hub
 -  **itch.io:** https://syed-abbas.itch.io/pc-play-hub (free download, v3.1 APK)
  - Also on AppsDone: https://appsdone.store/app/hu2ycs6gk
+ - Indie Hackers: https://www.indiehackers.com/product/pc-play-hub
 -  **Instagram:** @pcplayhub_official
 - Package: `com.pcplayhb` · Version 3.1 universal · ~48 MB · Android 6.0+ · arm64 / 32-bit / x86 / x86_64
 

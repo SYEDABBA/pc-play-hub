@@ -2,8 +2,8 @@
 
 **PC Play Hub** is a free Android app to play PC-style, PSP-format and web games on your phone with a full **on-screen Xbox-style controller** — no physical controller, keyboard or mouse needed.
 
-## Download PC Play Hub v3.4 (Free APK)
-- **Google Drive:** https://drive.google.com/file/d/1KWM7SpWc1iREMHh8Z-MlZsEVX02auz9F/view?usp=drivesdk
+## Download PC Play Hub v3.5 (Free APK)
+- **Google Drive:** https://drive.google.com/file/d/1z3dcPi49KVZRJbCyBtZzgUcfYaNEi8i9/view?usp=drivesdk
 - **GitHub:** https://github.com/SYEDABBA/pc-play-hub
 - **itch.io:** https://syed-abbas.itch.io/pc-play-hub (free download)
 - Also on AppsDone: https://appsdone.store/app/hu2ycs6gk
@@ -11,11 +11,11 @@
 - DevHunt: https://devhunt.org/tool/pc-play-hub
 - TinyLaunch (launch 1 Feb 2027): https://www.tinylaunch.com/launch/47418-pc-play-hub
 - **Instagram:** @pcplayhub_official
-- Package: `com.pcplayhb` · Version 3.4 universal · ~49 MB · Android 6.0+ · arm64 / 32-bit / x86 / x86_64
+- Package: `com.pcplayhb` · Version 3.5 universal · ~49 MB · Android 6.0+ · arm64 / 32-bit / x86 / x86_64
 
-## What's new in v3.4
+## What's new in v3.5
 - **119 free web games** built in
-- 10 new games: Gangster Uprising (GTA style), Drive Your City, Zombie Attack, Drive Anything, Voxiom.io, Imposter Online, Infected Days, Cry Islands, Tanuki Sunset Classic, Mad Town Andreas
+- Every game card now shows a real screenshot
 - Featured game: **Dustfall — Red Dead Style Western**, an original free western open-world browser game in that style. Dustfall is NOT Red Dead Redemption and is NOT a Rockstar game.
 - PSP full screen + controls fix
 
@@ -35,9 +35,9 @@
 **Are games included?** 119 free web games are built in. For PSP/GameCube/PC, import your own legally-owned game files.
 
 ## Keywords
-PC Play Hub, PC Play Hub APK, free PC games on phone, play PC games on Android, PSP emulator Android, on-screen controller, web games, retro gaming, no controller needed
+PC Play Hub, PC Play Hub APK, free PC games on phone, play PC games on Android, PSP emulator Android, on-screen controller Android, Dustfall western game, free Android games APK
 
 ## Open source credits
-Built on open-source projects including Winlator/Wine (LGPL-2.1), Box64/Box86, Mesa, DXVK and a PSP emulator core (GPL). License texts are included in the app/source.
+Built on open-source projects including Winlator/Wine (LGPL-2.1), Box64/Box86, Mesa, DXVK and a PSP emulator core. Their licenses apply to those components.
 
 Developer: Syed Games · Support: sabbasgame033@gmail.com

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://syedabba.github.io/pc-play-hub/sitemap.xml
